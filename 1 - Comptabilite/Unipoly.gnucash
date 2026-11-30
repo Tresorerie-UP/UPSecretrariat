@@ -89,7 +89,7 @@
 </book:slots>
 <gnc:count-data cd:type="commodity">1</gnc:count-data>
 <gnc:count-data cd:type="account">515</gnc:count-data>
-<gnc:count-data cd:type="transaction">7852</gnc:count-data>
+<gnc:count-data cd:type="transaction">7850</gnc:count-data>
 <gnc:count-data cd:type="budget">2</gnc:count-data>
 <gnc:count-data cd:type="price">4</gnc:count-data>
 <gnc:count-data cd:type="gnc:GncCustomer">1</gnc:count-data>
@@ -267574,36 +267574,6 @@
   </trn:splits>
 </gnc:transaction>
 <gnc:transaction version="2.0.0">
-  <trn:id type="guid">4a078e9fd1c64c84b6d800199b698e63</trn:id>
-  <trn:currency>
-    <cmdty:space>CURRENCY</cmdty:space>
-    <cmdty:id>CHF</cmdty:id>
-  </trn:currency>
-  <trn:date-posted>
-    <ts:date>2026-08-31 10:59:00 +0000</ts:date>
-  </trn:date-posted>
-  <trn:date-entered>
-    <ts:date>2026-11-23 11:54:25 +0000</ts:date>
-  </trn:date-entered>
-  <trn:description>Clôture des comptes Produits Fonctionnement (FONCT)</trn:description>
-  <trn:splits>
-    <trn:split>
-      <split:id type="guid">96b4430e94a5428ba9915a088ef2a2f1</split:id>
-      <split:reconciled-state>n</split:reconciled-state>
-      <split:value>15725/100</split:value>
-      <split:quantity>15725/100</split:quantity>
-      <split:account type="guid">7097608982a94c8a9ae66e0f627e5c62</split:account>
-    </trn:split>
-    <trn:split>
-      <split:id type="guid">b311353ce0384aad967b6845b239a131</split:id>
-      <split:reconciled-state>n</split:reconciled-state>
-      <split:value>-15725/100</split:value>
-      <split:quantity>-15725/100</split:quantity>
-      <split:account type="guid">dd9baea00e564894a00e77ef2f5946e6</split:account>
-    </trn:split>
-  </trn:splits>
-</gnc:transaction>
-<gnc:transaction version="2.0.0">
   <trn:id type="guid">811f37ef2fa746cd84ec93ca389e02b9</trn:id>
   <trn:currency>
     <cmdty:space>CURRENCY</cmdty:space>
@@ -267637,44 +267607,6 @@
       <split:reconciled-state>n</split:reconciled-state>
       <split:value>-779978/100</split:value>
       <split:quantity>-779978/100</split:quantity>
-      <split:account type="guid">166cc8a805174b04a14a9a26b4e3eb80</split:account>
-    </trn:split>
-  </trn:splits>
-</gnc:transaction>
-<gnc:transaction version="2.0.0">
-  <trn:id type="guid">ff99810942a74aeca19c5edbad35a118</trn:id>
-  <trn:currency>
-    <cmdty:space>CURRENCY</cmdty:space>
-    <cmdty:id>CHF</cmdty:id>
-  </trn:currency>
-  <trn:date-posted>
-    <ts:date>2026-09-01 10:59:00 +0000</ts:date>
-  </trn:date-posted>
-  <trn:date-entered>
-    <ts:date>2026-11-23 11:54:25 +0000</ts:date>
-  </trn:date-entered>
-  <trn:description>Clôture des comptes, 2025-2026, Produits, Comité, Fonct</trn:description>
-  <trn:slots>
-    <slot>
-      <slot:key>date-posted</slot:key>
-      <slot:value type="gdate">
-        <gdate>2026-09-01</gdate>
-      </slot:value>
-    </slot>
-  </trn:slots>
-  <trn:splits>
-    <trn:split>
-      <split:id type="guid">06df34201ebc4e6d8e5519d837082b7d</split:id>
-      <split:reconciled-state>n</split:reconciled-state>
-      <split:value>15725/100</split:value>
-      <split:quantity>15725/100</split:quantity>
-      <split:account type="guid">dd9baea00e564894a00e77ef2f5946e6</split:account>
-    </trn:split>
-    <trn:split>
-      <split:id type="guid">96675a2d44e649dd9fa6f1795a05b1a8</split:id>
-      <split:reconciled-state>n</split:reconciled-state>
-      <split:value>-15725/100</split:value>
-      <split:quantity>-15725/100</split:quantity>
       <split:account type="guid">166cc8a805174b04a14a9a26b4e3eb80</split:account>
     </trn:split>
   </trn:splits>
