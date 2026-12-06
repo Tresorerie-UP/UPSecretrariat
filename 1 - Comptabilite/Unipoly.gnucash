@@ -89,7 +89,7 @@
 </book:slots>
 <gnc:count-data cd:type="commodity">1</gnc:count-data>
 <gnc:count-data cd:type="account">516</gnc:count-data>
-<gnc:count-data cd:type="transaction">7854</gnc:count-data>
+<gnc:count-data cd:type="transaction">7864</gnc:count-data>
 <gnc:count-data cd:type="budget">2</gnc:count-data>
 <gnc:count-data cd:type="price">4</gnc:count-data>
 <gnc:count-data cd:type="gnc:GncCustomer">1</gnc:count-data>
@@ -131246,7 +131246,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2026-08-31 10:59:00 +0000</ts:date>
+    <ts:date>2026-09-30 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-09-27 12:34:46 +0000</ts:date>
@@ -131285,7 +131285,7 @@
   </trn:currency>
   <trn:num>1</trn:num>
   <trn:date-posted>
-    <ts:date>2026-08-31 10:59:00 +0000</ts:date>
+    <ts:date>2026-09-18 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-09-27 12:33:57 +0000</ts:date>
@@ -132754,7 +132754,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2026-11-02 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-04 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-10 18:53:47 +0000</ts:date>
@@ -132792,7 +132792,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2026-11-09 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-11 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-10 18:55:23 +0000</ts:date>
@@ -132830,7 +132830,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2026-11-16 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-18 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-23 14:14:30 +0000</ts:date>
@@ -133050,7 +133050,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-09-20 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-04 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-10-16 07:47:35 +0000</ts:date>
@@ -133088,7 +133088,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-04 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-10 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-10-16 07:46:57 +0000</ts:date>
@@ -133126,7 +133126,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-05 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-10 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-10-25 14:10:44 +0000</ts:date>
@@ -133164,7 +133164,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-05 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-10 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-10-25 14:12:10 +0000</ts:date>
@@ -133202,7 +133202,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-09 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-10 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-10-25 14:09:28 +0000</ts:date>
@@ -133240,7 +133240,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-18 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-10 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-04 02:22:14 +0000</ts:date>
@@ -133278,7 +133278,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-23 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-10 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-04 02:21:51 +0000</ts:date>
@@ -133316,7 +133316,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-28 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-10 23:55:31 +0000</ts:date>
@@ -133354,7 +133354,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-29 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-10 23:37:32 +0000</ts:date>
@@ -133392,7 +133392,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-30 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-10 23:34:52 +0000</ts:date>
@@ -133430,7 +133430,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-30 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-10 23:37:06 +0000</ts:date>
@@ -133468,7 +133468,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-10-30 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-10 23:38:07 +0000</ts:date>
@@ -133506,7 +133506,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-11-02 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-16 22:08:21 +0000</ts:date>
@@ -133544,7 +133544,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-11-07 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-22 11:15:45 +0000</ts:date>
@@ -133582,7 +133582,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-11-07 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-22 11:16:56 +0000</ts:date>
@@ -133620,7 +133620,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-11-11 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-22 11:20:44 +0000</ts:date>
@@ -133658,7 +133658,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-11-13 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-24 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-23 07:23:31 +0000</ts:date>
@@ -133688,7 +133688,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-11-13 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-30 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-26 10:13:26 +0000</ts:date>
@@ -133718,7 +133718,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-11-13 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-30 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-26 10:14:14 +0000</ts:date>
@@ -133748,7 +133748,7 @@
     <cmdty:id>CHF</cmdty:id>
   </trn:currency>
   <trn:date-posted>
-    <ts:date>2066-11-13 10:59:00 +0000</ts:date>
+    <ts:date>2026-11-30 10:59:00 +0000</ts:date>
   </trn:date-posted>
   <trn:date-entered>
     <ts:date>2026-11-26 10:14:38 +0000</ts:date>
@@ -316633,6 +316633,306 @@
     </trn:split>
   </trn:splits>
 </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">02110c2431774417a1cfd8c463a7b622</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2026-12-03 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:14:07 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-JARDIN-REMB-1 Paolo VARO Achat de botte de paille</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">3555aa2053744c9884f98e4646fb95ca</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>9000/100</split:value>
+     <split:quantity>9000/100</split:quantity>
+     <split:account type="guid">e35ad2157ada489eb7d60ca11f577a65</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">fb38ac4bdec7495e9f91898689466838</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-9000/100</split:value>
+     <split:quantity>-9000/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">1fd900f3e6954804be82aabda69dbea4</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2066-11-23 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:14:07 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-JARDIN-REMB-1 Paolo VARO Achat de botte de paille</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">0f618653aef248ae9a5e19d73812f804</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>9000/100</split:value>
+     <split:quantity>9000/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">41fc44399f704ad9b629d9ce131f928d</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-9000/100</split:value>
+     <split:quantity>-9000/100</split:quantity>
+     <split:account type="guid">3b7b9833b5374c9faa10ac0290d9cb44</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">7ea744383b7041b7954bb5d521c1761c</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2026-11-29 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:15:47 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-CASTOR-REMB-1 Sébastien PITTET Achat de nourriture + matériel de cuisine (casserole et services)</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">f33e78a3256243909d2e5cdc7682cb8c</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>1706/100</split:value>
+     <split:quantity>1706/100</split:quantity>
+     <split:account type="guid">472b8029f2ba46488b02891938fd8b56</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">7c565844244742e4abe573a9aad00f47</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-1706/100</split:value>
+     <split:quantity>-1706/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">f9de7ead241b4d3a9ad46f981c47825b</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2066-11-19 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:15:47 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-CASTOR-REMB-1 Sébastien PITTET Achat de nourriture + matériel de cuisine (casserole et services)</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">4a28aa9753ca43b3bebe0f29fff79d4a</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>1706/100</split:value>
+     <split:quantity>1706/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">cb1527d629274116bdcf4bbcfa09276a</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-1706/100</split:value>
+     <split:quantity>-1706/100</split:quantity>
+     <split:account type="guid">3b7b9833b5374c9faa10ac0290d9cb44</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">a00e0ee71d7d48639f008a8e36eb290c</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2026-12-04 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:19:27 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-CASTOR-REMB-2 Stefanie Kiess nourrite et sacs pour ecotopiales et black freeday</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">020770b50c4e40f7b8d48b443d482317</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>9965/100</split:value>
+     <split:quantity>9965/100</split:quantity>
+     <split:account type="guid">f13e62cdfca8430b83e70127d12ac25b</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">0cc432357ff64493846ce00b0d7c6912</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-9965/100</split:value>
+     <split:quantity>-9965/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">b68b638cd7d547e6af282fd389091d29</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2066-11-24 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:19:27 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-CASTOR-REMB-2 Stefanie Kiess nourrite et sacs pour ecotopiales et black freeday</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">e16b4329cf63465eb4acb1c3d3afb42b</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>9965/100</split:value>
+     <split:quantity>9965/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">2b1b2cb3753d4d3794a2eaf08d6df520</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-9965/100</split:value>
+     <split:quantity>-9965/100</split:quantity>
+     <split:account type="guid">3b7b9833b5374c9faa10ac0290d9cb44</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">52c89fc5ab1a4c99920bf1c03000ea54</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2026-11-29 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:25:19 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-API-REMB-1 Jean-Philippe Thiran Note de frais Rithner matériel</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">164797630efd4dbca5b1b2a7bf28501d</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>47129/100</split:value>
+     <split:quantity>47129/100</split:quantity>
+     <split:account type="guid">606f2a140a0a4c9db673f8e3d90e5831</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">feb0bc17be0c468f9ecaa5ccf03c691f</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-47129/100</split:value>
+     <split:quantity>-47129/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">ba486fa95cab461c807607c5a12b6b62</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2066-11-19 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:25:19 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-API-REMB-1 Jean-Philippe Thiran Note de frais Rithner matériel</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">acb8471a309b48e690fc8a7fd35e4b23</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>47129/100</split:value>
+     <split:quantity>47129/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">407fe0579b6747b18ca4b8f9974ed38c</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-47129/100</split:value>
+     <split:quantity>-47129/100</split:quantity>
+     <split:account type="guid">3b7b9833b5374c9faa10ac0290d9cb44</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">87c5436dacf04c61a87845c987ab1038</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2026-11-23 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:25:48 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-FNR-REMB-9 Elias PERRETEN Achat matériel : époxy</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">b4b9685f658f42f6ae1635cf78115943</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>1720/100</split:value>
+     <split:quantity>1720/100</split:quantity>
+     <split:account type="guid">1748dff7d6e948f0955bdb6ff377209f</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">ba6126d4c0014a6f9745d85b21370ebc</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-1720/100</split:value>
+     <split:quantity>-1720/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">d5c38965d26b4308870722a0a62ea2ad</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2066-11-13 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-06 16:25:48 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-FNR-REMB-9 Elias PERRETEN Achat matériel : époxy</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">08b63aeb9ce2423b807393b88e663f5f</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>1720/100</split:value>
+     <split:quantity>1720/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">55c895c99ee84bb1ab6afba4a90594f0</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-1720/100</split:value>
+     <split:quantity>-1720/100</split:quantity>
+     <split:account type="guid">3b7b9833b5374c9faa10ac0290d9cb44</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
 <gnc:budget version="2.0.0">
   <bgt:id type="guid">0ab81b15ff85407d88306ca66787e06c</bgt:id>
   <bgt:name>Budget global</bgt:name>
