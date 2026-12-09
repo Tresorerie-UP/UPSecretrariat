@@ -89,7 +89,7 @@
 </book:slots>
 <gnc:count-data cd:type="commodity">1</gnc:count-data>
 <gnc:count-data cd:type="account">516</gnc:count-data>
-<gnc:count-data cd:type="transaction">7864</gnc:count-data>
+<gnc:count-data cd:type="transaction">7868</gnc:count-data>
 <gnc:count-data cd:type="budget">2</gnc:count-data>
 <gnc:count-data cd:type="price">4</gnc:count-data>
 <gnc:count-data cd:type="gnc:GncCustomer">1</gnc:count-data>
@@ -316929,6 +316929,126 @@
      <split:reconciled-state>n</split:reconciled-state>
      <split:value>-1720/100</split:value>
      <split:quantity>-1720/100</split:quantity>
+     <split:account type="guid">3b7b9833b5374c9faa10ac0290d9cb44</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">c057692fdc3a401a9c24cdc07225ad9e</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2026-12-07 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-09 20:11:46 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-UPFL-REMB-7 Lucie Tournier Achat matériel couture (en France)</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">59a3a4208df94a8a93d60df20ae9ed01</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>1900/100</split:value>
+     <split:quantity>1900/100</split:quantity>
+     <split:account type="guid">9a4dadf2c58048c8a13677abce50d9f3</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">9409aa38303343e2b2c3b18aa4644ae4</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-1900/100</split:value>
+     <split:quantity>-1900/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">49630cecdca6450192f04124616d0b21</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2066-11-27 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-09 20:11:46 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-UPFL-REMB-7 Lucie Tournier Achat matériel couture (en France)</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">6f4646118e9643f69fbb085ee0373fd9</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>1900/100</split:value>
+     <split:quantity>1900/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">708e3acc15ec440aacaf3f531a8089ea</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-1900/100</split:value>
+     <split:quantity>-1900/100</split:quantity>
+     <split:account type="guid">3b7b9833b5374c9faa10ac0290d9cb44</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">bdc24d86d494400abbf2b2a039a688ac</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2026-12-09 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-09 20:13:27 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-JARDIN-REMB-2 Felix Schmeding Mobilité pour aller chercher de la paille</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">7c6271ba7559400b84e956c57834384f</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>5085/100</split:value>
+     <split:quantity>5085/100</split:quantity>
+     <split:account type="guid">bcc88b3f0df842ed90b30c2c876557ad</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">d39cb523a8a84b6892798e1ecb400f2e</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-5085/100</split:value>
+     <split:quantity>-5085/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+   </trn:splits>
+  </gnc:transaction>
+  <gnc:transaction version="2.0.0">
+   <trn:id type="guid">e981b424805e41a48e6dfd431333fdb0</trn:id>
+   <trn:currency>
+    <cmdty:space>CURRENCY</cmdty:space>
+    <cmdty:id>CHF</cmdty:id>
+   </trn:currency>
+   <trn:date-posted>
+    <ts:date>2066-11-29 10:59:00 +0000</ts:date>
+   </trn:date-posted>
+   <trn:date-entered>
+    <ts:date>2026-12-09 20:13:27 +0000</ts:date>
+   </trn:date-entered>
+   <trn:description>S2627-JARDIN-REMB-2 Felix Schmeding Mobilité pour aller chercher de la paille</trn:description>
+   <trn:splits>
+    <trn:split>
+     <split:id type="guid">b7e6a9d534224f7a8997dcae1590be87</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>5085/100</split:value>
+     <split:quantity>5085/100</split:quantity>
+     <split:account type="guid">988c1388f2214e17922a53882032410d</split:account>
+    </trn:split>
+    <trn:split>
+     <split:id type="guid">b6296f57a1334fc59d061cf138815521</split:id>
+     <split:reconciled-state>n</split:reconciled-state>
+     <split:value>-5085/100</split:value>
+     <split:quantity>-5085/100</split:quantity>
      <split:account type="guid">3b7b9833b5374c9faa10ac0290d9cb44</split:account>
     </trn:split>
    </trn:splits>
